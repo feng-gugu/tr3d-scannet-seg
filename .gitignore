@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pth
+*.pkl
+work_dirs/
+data/
+.vscode/
+*.log
+wandb/
+checkpoints/
+*.tar
+*.tar.gz
+*.zip
+lf/
+master.zip
